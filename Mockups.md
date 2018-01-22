@@ -1,4 +1,4 @@
-1. Log in
+1. [Log in](https://ninjamock.com/s/J7FS3Wx)
 2. Register
 3. [Private office](https://ninjamock.com/s/XT6T3Wx)
 4. Edit user profile
